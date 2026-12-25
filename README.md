@@ -1,2 +1,3 @@
 # notes
-Knowledge base from different small projects
+
+Digital garden with notes and sources from my different projects.
